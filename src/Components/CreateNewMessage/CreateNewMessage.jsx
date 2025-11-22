@@ -1,4 +1,4 @@
-import React from 'react'
+
 import './CreateNewMessage.css'
 
 const CreateNewMessage = ({createNewMessage}) => {
@@ -17,7 +17,7 @@ const CreateNewMessage = ({createNewMessage}) => {
         <form onSubmit={handleSubmit}>
             <div>
                 <label htmlFor="message">Nuevo Mensaje:</label>
-                <textarea name="message" id="message" placeholder='Ingrese su mensaje'/>
+                <textarea className='message-input' name="message" id="message" placeholder='Ingrese su mensaje'/>
             </div>
             <button className='submit-button' type='submit'>Enviar</button>
         </form>

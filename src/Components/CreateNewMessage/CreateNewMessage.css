@@ -1,0 +1,14 @@
+.message-input {
+  width: 100%;
+  min-height: 40px;
+  max-height: 150px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  resize: none; /* evita que el usuario deforme el textarea */
+  font-size: 16px;
+  outline: none;
+}
+.message-input:focus {
+  border-color: #4a8ef1;
+}
