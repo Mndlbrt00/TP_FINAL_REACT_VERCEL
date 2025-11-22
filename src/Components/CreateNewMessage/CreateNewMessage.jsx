@@ -14,7 +14,7 @@ const CreateNewMessage = ({createNewMessage}) => {
     }
 
     return (
-        <form onSubmit={handleSubmit}>
+        <form className='form-group' onSubmit={handleSubmit}>
             <div>
                 <label htmlFor="message">Nuevo Mensaje:</label>
                 <textarea className='message-input' name="message" id="message" placeholder='Ingrese su mensaje'/>
